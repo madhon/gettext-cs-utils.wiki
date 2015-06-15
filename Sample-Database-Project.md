@@ -1,8 +1,8 @@
 #Introduction#
 
-This page will guide you towards the creation of an internationalized console project for c-sharp using Gettext, using a SQL database to store the translated strings instead of po files. The source code for this sample can be found here.
+This page will guide you towards the creation of an internationalized console project for c-sharp using Gettext, using a SQL database to store the translated strings instead of po files. The source code for this sample can be found [here](https://github.com/madhon/gettext-cs-utils/tree/master/Gettext.CsUtils/Samples/Gettext.Samples.Database).
 
-This tutorial assumes that you already know how to create a simple console project using these tools.
+This tutorial assumes that you already know [[how to create a simple console project|simple-console-project]]   using these tools.
 
 #T4 Template for Database#
 
@@ -57,3 +57,14 @@ Depending on where you will be keeping the po translated files, it is a good pra
     pause
 
 You should see the following records now in your Strings table in the database; they will be used for translation when the project is executed. 
+
+| culture  | key  | value  |
+|---|---|---|
+| en  | Hello world  |   |
+| es  | Hello world  | Hola mundo  |
+| fr  | Hello world  | Bonjour tout le monde  |
+| pt  | Hello world  | Ol? mundo   |
+
+#Execute the project#
+
+Now you have both configured your project to use a database as a repository for translated resource sets, and have dumped all translated strings into the database. You are ready to run the project and check the results! 
