@@ -15,7 +15,7 @@ Include the Strings.tt template as usual, and add the value this.ServerMapPath =
     </appSettings>
 
 Also, create a Gettext/Po folder in your application root that will be where you will copy the translated po files when ready.
-
+![ProjectStructure](https://github.com/madhon/gettext-cs-utils.content/blob/master/images/SampleMvcProject/ProjectStructure.png)
 #Add Translation ASP NET Control#
 
 The usual way for translating strings in web pages is to use the <%= %> syntax to introduce code, and invoke the translation function there. For example, should we want to output an internationalized Hello world string in the home page, we may write:
@@ -63,6 +63,8 @@ For the sake of this example we will use the most simple one: use the browser's 
 #<globalization uiCulture="auto"/>#
 
 This will use the Accept-Language headers sent to the server by the browser and apply them to the current thread. So in order to test the site in different languages, you will have to change your browser's languages. In Firefox, for example, just go to Tools, Options, and choose to change language:
+![ChooseLang](https://github.com/madhon/gettext-cs-utils.content/blob/master/images/SampleMvcProject/ChangeLang.png)
+
 
 #Extracting strings#
 
@@ -101,3 +103,5 @@ Note that strings from ASP NET pages have an additional postrings extension, the
 #Executing the Project#
 
 Copy the po files for the different cultures in the Gettext/Po folder you created earlier. Make sure to specify that these files are copied to the output directory, so it can be properly accessed. Now run the project, set your browser's language to spanish, and check the results: 
+
+![Running](https://github.com/madhon/gettext-cs-utils.content/blob/master/images/SampleMvcProject/Running.png)
