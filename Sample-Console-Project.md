@@ -10,6 +10,8 @@ Create a new c-sharp console project, in this sample Gettext.Samples.Console, an
 
 Next step is to create a [T4](http://msdn.microsoft.com/en-us/library/bb126445.aspx) template that will generate the static translation functions and contain the resource manager singleton. Note that the Strings.T function that will be used for translation is defined in the code file spawned by the template; when you save the template tt file, it writes a dependant Strings.cs file with the generated code. 
 
+![ProjectStructure1](https://github.com/madhon/gettext-cs-utils.content/blob/master/images/SampleConsoleProject/ProjectStructure1.png)
+
 There are several options that can be speficied for the template; by now, we will only specify the folder that will contain the resources, the resource and class name, and the project namespace.
 
 
@@ -74,8 +76,12 @@ Next step is to give the Strings.pot file to the translators in order to obtain 
 
 For every translated Strings.po file you have, simply add them to the project in a specific folder, each of them in a folder with the two-letter name of the culture. Since we specified Resources to be the lookup folder in the Strings.tt file, we simply paste them there. 
 
+![ProjectStructure2](https://github.com/madhon/gettext-cs-utils.content/blob/master/images/SampleConsoleProject/ProjectStructure2.png)
+
 #Executing#
 
 By now you should have a console project with a Strings class that provides translation functions, along with a po resource file for each of the different cultures you are planning to support. Compile and execute the project and see the different results!
+
+![Executing](https://github.com/madhon/gettext-cs-utils.content/blob/master/images/SampleConsoleProject/Execution.png)
 
 Note from the german execution, that a non-found culture will eventually return the string in a neutral language (in this case, English). Also, any locale-specific cultures, if not found, will fall back to their neutral version appropriately. 
