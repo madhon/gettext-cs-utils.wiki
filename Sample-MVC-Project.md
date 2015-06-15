@@ -15,7 +15,9 @@ Include the Strings.tt template as usual, and add the value this.ServerMapPath =
     </appSettings>
 
 Also, create a Gettext/Po folder in your application root that will be where you will copy the translated po files when ready.
+
 ![ProjectStructure](https://github.com/madhon/gettext-cs-utils.content/blob/master/images/SampleMvcProject/ProjectStructure.png)
+
 #Add Translation ASP NET Control#
 
 The usual way for translating strings in web pages is to use the <%= %> syntax to introduce code, and invoke the translation function there. For example, should we want to output an internationalized Hello world string in the home page, we may write:
