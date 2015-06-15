@@ -40,7 +40,11 @@ One of the tools included in this package is the [Database Resource Generator](h
 
 After creating an empty GettextSample database, and configuring the application settings and connection string for the generator, you can use it to set up all necessary artifacts. Invoke the generator with the -p switch so it sets up both the strings table and all the required stored procedures.
 
+![ResourceGeneratorPrepare](https://github.com/madhon/gettext-cs-utils.content/blob/master/images/SampleDatabaseProject/ResourceGeneratorPrepare.png)
+
 Your database should now have the Strings table, and GettextGetResourceSet, GettextInsertResource and GettextDeleteResourceSet stored procedures.
+
+![Database](https://github.com/madhon/gettext-cs-utils.content/blob/master/images/SampleDatabaseProject/Database.png)
 
 #Dumping po files#
 
