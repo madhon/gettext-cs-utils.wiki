@@ -2,7 +2,7 @@
 
 This page will guide you towards the creation of an internationalized console project for c-sharp using Gettext, using a SQL database to store the translated strings instead of po files. The source code for this sample can be found [here](https://github.com/madhon/gettext-cs-utils/tree/master/Gettext.CsUtils/Samples/Gettext.Samples.Database).
 
-This tutorial assumes that you already know [[how to create a simple console project|simple-console-project]]   using these tools.
+This tutorial assumes that you already know [[how to create a simple console project|Sample-Console-Project]]   using these tools.
 
 #T4 Template for Database#
 
@@ -34,7 +34,8 @@ You must also add a Gettext connection string in the application configuration f
 These are the only changes required on the application itself. The major changes now are how to handle the po files and inserting them into the database.
 #Database Resource Generator#
 
-One of the tools included in this package is the Database Resource Generator. See this page for more details on how to configure it appropriately before you continue reading.
+One of the tools included in this package is the [Database Resource Generator](https://github.com/madhon/gettext-cs-utils/tree/master/Gettext.CsUtils/Tools/Gettext.DatabaseResourceGenerator). See 
+[[this page|Database-Resource-Generator]] for more details on how to configure it appropriately before you continue reading.
 #Preparing the Database#
 
 After creating an empty GettextSample database, and configuring the application settings and connection string for the generator, you can use it to set up all necessary artifacts. Invoke the generator with the -p switch so it sets up both the strings table and all the required stored procedures.
